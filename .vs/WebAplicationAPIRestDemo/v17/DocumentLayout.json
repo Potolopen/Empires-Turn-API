@@ -1,0 +1,247 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|c:\\users\\erica\\desktop\\trabajos\\empiresturnapi2\\webapplicationapidemo-20260324t172937z-1-001\\webapplicationapidemo\\webapplicationapidemo\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|solutionrelative:webapplicationapidemo\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|c:\\users\\erica\\desktop\\trabajos\\empiresturnapi2\\webapplicationapidemo-20260324t172937z-1-001\\webapplicationapidemo\\webapplicationapidemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|solutionrelative:webapplicationapidemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|c:\\users\\erica\\desktop\\trabajos\\empiresturnapi2\\webapplicationapidemo-20260324t172937z-1-001\\webapplicationapidemo\\webapplicationapidemo\\dal\\service\\statsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|solutionrelative:webapplicationapidemo\\dal\\service\\statsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|c:\\users\\erica\\desktop\\trabajos\\empiresturnapi2\\webapplicationapidemo-20260324t172937z-1-001\\webapplicationapidemo\\webapplicationapidemo\\dal\\model\\estadisticaglobal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|solutionrelative:webapplicationapidemo\\dal\\model\\estadisticaglobal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|c:\\users\\erica\\desktop\\trabajos\\empiresturnapi2\\webapplicationapidemo-20260324t172937z-1-001\\webapplicationapidemo\\webapplicationapidemo\\dal\\model\\personaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|solutionrelative:webapplicationapidemo\\dal\\model\\personaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|c:\\users\\erica\\desktop\\trabajos\\empiresturnapi2\\webapplicationapidemo-20260324t172937z-1-001\\webapplicationapidemo\\webapplicationapidemo\\dal\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|solutionrelative:webapplicationapidemo\\dal\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|c:\\users\\erica\\desktop\\trabajos\\empiresturnapi2\\webapplicationapidemo-20260324t172937z-1-001\\webapplicationapidemo\\webapplicationapidemo\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|solutionrelative:webapplicationapidemo\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|c:\\users\\erica\\desktop\\trabajos\\empiresturnapi2\\webapplicationapidemo-20260324t172937z-1-001\\webapplicationapidemo\\webapplicationapidemo\\controllers\\statscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|solutionrelative:webapplicationapidemo\\controllers\\statscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|c:\\users\\erica\\desktop\\trabajos\\empiresturnapi2\\webapplicationapidemo-20260324t172937z-1-001\\webapplicationapidemo\\webapplicationapidemo\\dal\\model\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|solutionrelative:webapplicationapidemo\\dal\\model\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|c:\\users\\erica\\desktop\\trabajos\\empiresturnapi2\\webapplicationapidemo-20260324t172937z-1-001\\webapplicationapidemo\\webapplicationapidemo\\dal\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|solutionrelative:webapplicationapidemo\\dal\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|c:\\users\\erica\\desktop\\trabajos\\empiresturnapi2\\webapplicationapidemo-20260324t172937z-1-001\\webapplicationapidemo\\webapplicationapidemo\\dal\\model\\estadisticapersonaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|solutionrelative:webapplicationapidemo\\dal\\model\\estadisticapersonaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|c:\\users\\erica\\desktop\\trabajos\\empiresturnapi2\\webapplicationapidemo-20260324t172937z-1-001\\webapplicationapidemo\\webapplicationapidemo\\webaplicationapirestdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|solutionrelative:webapplicationapidemo\\webaplicationapirestdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|c:\\users\\erica\\desktop\\trabajos\\empiresturnapi2\\webapplicationapidemo-20260324t172937z-1-001\\webapplicationapidemo\\webapplicationapidemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B9D8F044-C3B1-4BEB-9C88-B26A5CB7FE76}|WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj|solutionrelative:webapplicationapidemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StatsController.cs",
+              "DocumentMoniker": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\Controllers\\StatsController.cs",
+              "RelativeDocumentMoniker": "WebApplicationAPIDemo\\Controllers\\StatsController.cs",
+              "ToolTip": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\Controllers\\StatsController.cs",
+              "RelativeToolTip": "WebApplicationAPIDemo\\Controllers\\StatsController.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAYwC8AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T15:02:34.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StatsService.cs",
+              "DocumentMoniker": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\DAL\\Service\\StatsService.cs",
+              "RelativeDocumentMoniker": "WebApplicationAPIDemo\\DAL\\Service\\StatsService.cs",
+              "ToolTip": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\DAL\\Service\\StatsService.cs",
+              "RelativeToolTip": "WebApplicationAPIDemo\\DAL\\Service\\StatsService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC4AAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T14:53:01.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EstadisticaGlobal.cs",
+              "DocumentMoniker": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\DAL\\Model\\EstadisticaGlobal.cs",
+              "RelativeDocumentMoniker": "WebApplicationAPIDemo\\DAL\\Model\\EstadisticaGlobal.cs",
+              "ToolTip": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\DAL\\Model\\EstadisticaGlobal.cs",
+              "RelativeToolTip": "WebApplicationAPIDemo\\DAL\\Model\\EstadisticaGlobal.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T19:32:11.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EstadisticaPersonaje.cs",
+              "DocumentMoniker": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\DAL\\Model\\EstadisticaPersonaje.cs",
+              "RelativeDocumentMoniker": "WebApplicationAPIDemo\\DAL\\Model\\EstadisticaPersonaje.cs",
+              "ToolTip": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\DAL\\Model\\EstadisticaPersonaje.cs",
+              "RelativeToolTip": "WebApplicationAPIDemo\\DAL\\Model\\EstadisticaPersonaje.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T19:31:09.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Personaje.cs",
+              "DocumentMoniker": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\DAL\\Model\\Personaje.cs",
+              "RelativeDocumentMoniker": "WebApplicationAPIDemo\\DAL\\Model\\Personaje.cs",
+              "ToolTip": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\DAL\\Model\\Personaje.cs",
+              "RelativeToolTip": "WebApplicationAPIDemo\\DAL\\Model\\Personaje.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T19:26:09.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplicationAPIDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\Program.cs",
+              "RelativeToolTip": "WebApplicationAPIDemo\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:13:21.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WebAplicationAPIRestDemo.csproj",
+              "DocumentMoniker": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj",
+              "RelativeDocumentMoniker": "WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj",
+              "ToolTip": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj",
+              "RelativeToolTip": "WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-24T18:12:23.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\DAL\\Model\\Usuario.cs",
+              "RelativeDocumentMoniker": "WebApplicationAPIDemo\\DAL\\Model\\Usuario.cs",
+              "ToolTip": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\DAL\\Model\\Usuario.cs",
+              "RelativeToolTip": "WebApplicationAPIDemo\\DAL\\Model\\Usuario.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:52:27.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "WebApplicationAPIDemo\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "WebApplicationAPIDemo\\Controllers\\AuthController.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAQwBYAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:52:00.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\DAL\\Service\\UserService.cs",
+              "RelativeDocumentMoniker": "WebApplicationAPIDemo\\DAL\\Service\\UserService.cs",
+              "ToolTip": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\DAL\\Service\\UserService.cs",
+              "RelativeToolTip": "WebApplicationAPIDemo\\DAL\\Service\\UserService.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAYwAgAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:50:56.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\DAL\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplicationAPIDemo\\DAL\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\DAL\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "WebApplicationAPIDemo\\DAL\\Persistence\\AppDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:45:51.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\Startup.cs",
+              "RelativeDocumentMoniker": "WebApplicationAPIDemo\\Startup.cs",
+              "ToolTip": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\Startup.cs",
+              "RelativeToolTip": "WebApplicationAPIDemo\\Startup.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADIAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:44:13.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplicationAPIDemo\\appsettings.json",
+              "ToolTip": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\appsettings.json",
+              "RelativeToolTip": "WebApplicationAPIDemo\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-24T17:35:17.918Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

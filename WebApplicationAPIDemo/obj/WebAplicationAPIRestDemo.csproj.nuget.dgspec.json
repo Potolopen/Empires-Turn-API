@@ -1,0 +1,89 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj",
+        "projectName": "WebAplicationAPIRestDemo",
+        "projectPath": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\WebAplicationAPIRestDemo.csproj",
+        "packagesPath": "C:\\Users\\erica\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\erica\\Desktop\\Trabajos\\EmpiresTurnAPI2\\WebApplicationAPIDemo-20260324T172937Z-1-001\\WebApplicationAPIDemo\\WebApplicationAPIDemo\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\erica\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netcoreapp3.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netcoreapp3.1": {
+            "targetAlias": "netcoreapp3.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "netcoreapp3.1": {
+          "targetAlias": "netcoreapp3.1",
+          "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.1.0, )"
+            },
+            "Microsoft.AspNet.WebApi.Cors": {
+              "target": "Package",
+              "version": "[5.2.7, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[3.1.32, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.2.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.202\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
